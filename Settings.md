@@ -14,6 +14,7 @@ brought back with **Restore**.
 |---|---|
 | First name, Last name | Used in exports, reports, shares |
 | Callsign | Optional. Goes to ADIF `STATION_CALLSIGN` / `OPERATOR` |
+| Physical QSL Address | Up to 4 lines (empty lines are dropped). Added to the email reception reports so stations can mail you a paper QSL card |
 | ITU region | Region 1 — Europe, Africa, Middle East · Region 2 — Americas · Region 3 — Asia and Oceania · **Extended — all regions** (default) |
 | Interface language | Automatic (system language), or one of the installed translations: English (default) and Español |
 

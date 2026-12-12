@@ -61,6 +61,8 @@ The report is **in English**:
   language, SINPO, S level (average, minimum and peak), receiver, antenna, location with locator,
   your comments, the list of attachments and a request for a QSL, signed with your name, callsign
   and city.
+- **Paper QSL:** if you filled in *Physical QSL Address* in ⚙ → Listener, the report adds
+  "For a paper QSL card, my postal address is:" with those lines, right after the QSL request.
 - **Attachments:** the listening's recordings, images and files.
 
 **SWL Notes does not send anything.** It opens a draft in your system's mail program (Thunderbird,
