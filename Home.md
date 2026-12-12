@@ -66,4 +66,8 @@ This wiki describes version **1.1.0**.
 ## Credits
 
 Broadcast schedules: [EiBi](http://www.eibispace.de/) by Eike Bierwirth. CAT:
+<<<<<<< HEAD
 [Hamlib](https://hamlib.github.io/).
+=======
+[Hamlib](https://hamlib.github.io/).
+>>>>>>> 53c4a32 (User guide for SWL Notes 1.1.0)

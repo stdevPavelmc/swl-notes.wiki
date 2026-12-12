@@ -63,4 +63,8 @@ sudo apt remove swl-notes
 ```
 
 (or `sudo make uninstall` from the source tree). Removing the package does **not** delete your log:
+<<<<<<< HEAD
 the [[Data Folder]] stays in `~/.local/share/swl-notes/`.
+=======
+the [[Data Folder]] stays in `~/.local/share/swl-notes/`.
+>>>>>>> 53c4a32 (User guide for SWL Notes 1.1.0)
