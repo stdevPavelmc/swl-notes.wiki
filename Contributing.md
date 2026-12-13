@@ -69,8 +69,15 @@ maintainer names you as a contributor. To be added, mention it in an issue or in
 
 ## Versions and releases
 
-- **Semantic versioning** `MAJOR.MINOR.PATCH`: MAJOR when the data folder or the way of working
-  breaks, MINOR for new features, PATCH for fixes.
+- **Semantic versioning** `MAJOR.MINOR.PATCH`, bumped in every commit that changes the program:
+  - PATCH (1.0.0 → 1.0.1): a fix, a CI or build tweak, or a tweak to a feature already committed;
+  - MINOR (1.0.0 → 1.1.0): a new feature, in the commit that adds it;
+  - MAJOR (1.6.67 → 2.0.0): a breaking change, such as a new platform (Windows, macOS, Android…)
+    or a data folder that no longer works as before.
+
+  The version is written only in `src/swl_notes/__init__.py`; the same commit adds its
+  `## [x.y.z] - date` section to `CHANGELOG.md`. The build fills it in everywhere else. See
+  `AGENTS.md` in the repository for the details.
 - A push to `main` builds and tests the package on **amd64 and arm64** and prepares a **draft**
-  GitHub release `v<version>` with the `.deb`, `SHA256SUMS`, the changelog section and the commits
+  GitHub release `v<version>` with the `.deb`, `SHA256SUMS`, the changelog sections and the commits
   since the previous release. The maintainer reviews and publishes it by hand.

@@ -4,12 +4,12 @@ SWL Notes is packaged for **Ubuntu 26.04**. Other distributions are not supporte
 
 ## Install the package
 
-1. Download `swl-notes_1.1.0_all.deb` from the
+1. Download `swl-notes_<version>_all.deb` (the newest one) from the
    [GitHub Releases](https://github.com/stdevPavelmc/swl-notes/releases) page.
 2. Install it with `apt`, which also installs the dependencies:
 
    ```bash
-   sudo apt install ./swl-notes_1.1.0_all.deb
+   sudo apt install ./swl-notes_*_all.deb
    ```
 
 There is one package for all architectures (`Architecture: all`); it is built and tested on both
@@ -63,8 +63,4 @@ sudo apt remove swl-notes
 ```
 
 (or `sudo make uninstall` from the source tree). Removing the package does **not** delete your log:
-<<<<<<< HEAD
 the [[Data Folder]] stays in `~/.local/share/swl-notes/`.
-=======
-the [[Data Folder]] stays in `~/.local/share/swl-notes/`.
->>>>>>> 53c4a32 (User guide for SWL Notes 1.1.0)

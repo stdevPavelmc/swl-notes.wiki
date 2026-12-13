@@ -5,7 +5,7 @@ hear: the station, when (always in UTC) and how — mode, language, S-meter and 
 comments, FLAC recordings, screenshots and any other file. The interface is in English and
 Spanish.
 
-This wiki describes version **1.1.0**.
+This wiki describes the latest release (see the version in **About**, F1).
 
 ## Main ideas
 
@@ -66,8 +66,4 @@ This wiki describes version **1.1.0**.
 ## Credits
 
 Broadcast schedules: [EiBi](http://www.eibispace.de/) by Eike Bierwirth. CAT:
-<<<<<<< HEAD
 [Hamlib](https://hamlib.github.io/).
-=======
-[Hamlib](https://hamlib.github.io/).
->>>>>>> 53c4a32 (User guide for SWL Notes 1.1.0)
