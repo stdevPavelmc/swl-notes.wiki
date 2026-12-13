@@ -6,7 +6,10 @@ Everything SWL Notes keeps lives in **one folder**:
 ~/.local/share/swl-notes/
 ```
 
-(or `$XDG_DATA_HOME/swl-notes` if you set `XDG_DATA_HOME`). Settings are stored inside the database
+(or `$XDG_DATA_HOME/swl-notes` if you set `XDG_DATA_HOME`). On **Windows** it is
+`%LOCALAPPDATA%\swl-notes` (for example `C:\Users\you\AppData\Local\swl-notes`), and
+`SWL Notes\data` for the portable copy. The contents are the same on both systems, so a backup
+made on Linux can be unzipped on Windows and the other way round (see [[Export and Backup]]). Settings are stored inside the database
 too, so nothing goes to `~/.config`. ⚙ Settings → General → *Data folder* shows the folder and has
 an **Open folder** button; the About box (F1) shows it as a link.
 

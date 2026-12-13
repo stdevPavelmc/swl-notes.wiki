@@ -23,6 +23,30 @@ No. Removing the package leaves your [[Data Folder]] (`~/.local/share/swl-notes/
 **Where did a deleted recording or image go?**
 To the system trash. You can restore the file from there, but the listening no longer points to it.
 
+## Windows
+
+**Windows says it protected my PC when I run the setup.**
+The files are not signed yet. Click **More info → Run anyway**. You can compare the file with
+`SHA256SUMS` on the release page.
+
+**My antivirus deletes or blocks `swl-notes.exe` or `rigctld.exe`.**
+A false positive, common with programs packed like SWL Notes. Restore the file and add an
+exception, and please report it to your antivirus vendor.
+
+**My radio's COM port is not in the list.**
+Plug the radio in and switch it on before opening ⚙ Settings, install its USB driver (Silicon Labs
+CP210x for most Yaesu and Icom radios), and look for the port in *Device Manager → Ports (COM &
+LPT)*. You can type the port name, such as `COM12`, into the box.
+
+**The report email opens without attachments.**
+Your default mail program does not accept drafts through Simple MAPI (the built-in Mail app does
+not). Choose Outlook or Thunderbird in *Settings → Apps → Default apps → Email*, or attach the files
+by hand.
+
+**Can I move my log between Linux and Windows?**
+Yes: make a backup (⚙ → General → *Back up to .zip…*) on one system, close SWL Notes on the other
+and unzip the backup into its data folder (see [[Export and Backup]]).
+
 ## Radio and CAT
 
 **My radio has no CAT. Can I still use SWL Notes?**

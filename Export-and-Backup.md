@@ -122,3 +122,11 @@ without unsaved or temporary files. It remembers the folder you chose.
 
 Use the backup rather than copying the data folder while the app is open: a copy taken while SWL
 Notes is running could leave the database inconsistent. See [[Data Folder]].
+
+### Using a backup
+
+The `.zip` holds the contents of the data folder. To bring a log back — on the same computer or on
+another one, Linux or Windows — close SWL Notes and unzip the backup into the data folder
+(`~/.local/share/swl-notes` on Linux, `%LOCALAPPDATA%\swl-notes` on Windows, `SWL Notes\data` for
+the portable copy), replacing what is there. Or keep it elsewhere and start SWL Notes with
+`--data-dir` pointing to the unzipped folder.

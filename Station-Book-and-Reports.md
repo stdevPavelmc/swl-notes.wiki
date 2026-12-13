@@ -65,9 +65,14 @@ The report is **in English**:
   "For a paper QSL card, my postal address is:" with those lines, right after the QSL request.
 - **Attachments:** the listening's recordings, images and files.
 
-**SWL Notes does not send anything.** It opens a draft in your system's mail program (Thunderbird,
-Evolution, KMail…) through `xdg-email`, from the `xdg-utils` package, which hands over the
-attachments. You review it and send it yourself. Without `xdg-email`, a `mailto:` link opens with the
-text, and you are told to attach the files by hand.
+**SWL Notes does not send anything.** It opens a draft in your system's mail program, with the
+attachments, and you review it and send it yourself:
+
+- **Linux:** through `xdg-email` (package `xdg-utils`), in Thunderbird, Evolution, KMail…
+- **Windows:** through Simple MAPI, in the default mail program — Outlook, Thunderbird, eM Client…
+  (set it in *Settings → Apps → Default apps → Email*). The Mail app built into Windows does not
+  take drafts this way.
+
+Otherwise a `mailto:` link opens with the text only, and you are told to attach the files by hand.
 
 See also [[Sharing]] to post a listening on social networks.

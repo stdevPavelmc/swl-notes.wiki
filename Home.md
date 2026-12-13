@@ -1,6 +1,6 @@
 # SWL Notes
 
-**SWL Notes** is a shortwave listening (SWL) logbook for Linux. Open it, tune in, and log what you
+**SWL Notes** is a shortwave listening (SWL) logbook for Linux and Windows. Open it, tune in, and log what you
 hear: the station, when (always in UTC) and how — mode, language, S-meter and SINPO — with
 comments, FLAC recordings, screenshots and any other file. The interface is in English and
 Spanish.

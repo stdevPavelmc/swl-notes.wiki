@@ -17,14 +17,18 @@ connections under **CAT connection**:
 |---|---|---|
 | **Launch rigctld (managed by SWL Notes)** — the default | Starts its own `rigctld` on a free local port when the radio is selected, stops it when you change radio or quit, and restarts it if it dies (the CAT indicator shows it) | Hamlib model (searchable: type *FT-991*, *IC-7300*…), serial port, baud, format (bits, parity, stop), handshake and, for Icom, the CI-V address. *(default)* means the value hamlib uses for that model |
 | **Connect to an existing rigctld (client mode)** | Connects as a client to a `rigctld` that is already running; never starts or stops it. Use it for a radio on another computer, or shared with WSJT-X or fldigi | Host : port (default `127.0.0.1:4532`) |
-| **GQRX remote control (Linux SDR)** | Connects to GQRX's remote control. GQRX is not hamlib, so SWL Notes speaks its protocol directly | Host : port (default `127.0.0.1:7356`) and **S9 is … dBFS** (default −73) |
+| **GQRX remote control (SDR receiver)** | Connects to GQRX's remote control. GQRX is not hamlib, so SWL Notes speaks its protocol directly | Host : port (default `127.0.0.1:7356`) and **S9 is … dBFS** (default −73) |
 
-Detected serial ports are listed with stable names first (such as `/dev/serial/by-id/…`).
+Detected serial ports are listed with stable names first (such as `/dev/serial/by-id/…`). On
+**Windows** they are COM ports (`COM3`, `COM4`, `COM10`…): the list shows the ports present when the
+dialog opens, so plug the radio in first. If your radio's port is missing, install its USB driver
+(for example Silicon Labs CP210x) and check *Device Manager → Ports (COM & LPT)*. You can also type
+the port name.
 
 ### GQRX
 
 1. In GQRX, turn on **Tools → Remote control**.
-2. In SWL Notes, choose **GQRX remote control (Linux SDR)** and check the host and port.
+2. In SWL Notes, choose **GQRX remote control (SDR receiver)** and check the host and port.
 3. Calibrate the S-meter: GQRX reports the signal level in dBFS, which depends on the SDR's gain.
    *S9 is … dBFS* sets which level the S-meter shows as S9. **Test connection** shows the current
    dBFS to help you set it.
@@ -93,5 +97,5 @@ From a source checkout you can probe a radio outside the app:
 
 ```
 PYTHONPATH=src python3 -m swl_notes.tools.cat_probe --port 4532          # existing rigctld
-PYTHONPATH=src python3 -m swl_notes.tools.cat_probe --model 1035 --serial /dev/ttyUSB0 --baud 38400   # FT-991A
+PYTHONPATH=src python3 -m swl_notes.tools.cat_probe --model 1035 --serial /dev/ttyUSB0 --baud 38400   # FT-991A (Windows: --serial COM3)
 ```
